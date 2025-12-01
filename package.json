@@ -1,0 +1,71 @@
+{
+  "name": "@authial/strategies-dependencies",
+  "version": "0.1.0",
+  "description": "Shared dependencies for Authial Passport strategies",
+  "private": false,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "keywords": [
+    "authial",
+    "passport",
+    "oauth",
+    "oauth2",
+    "authentication"
+  ],
+  "author": "Vaibhav Maurya",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/authial/authial.git"
+  },
+  "files": [
+    "dist/**/*",
+    "src/typescript/**/*"
+  ],
+  "exports": {
+    "./eslint": "./dist/eslint/index.js",
+    "./prettier": "./dist/prettier/index.js",
+    "./tsconfig": "./src/typescript/config.json",
+    "./test": {
+      "import": "./dist/test/index.js",
+      "types": "./dist/test/index.d.ts"
+    },
+    "./passport": {
+      "import": "./dist/passport/index.js",
+      "types": "./dist/passport/index.d.ts"
+    }
+  },  
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint . --ext .ts,.js",
+    "lint:fix": "eslint . --ext .ts,.js --fix",
+    "format": "prettier --write \"src/**/*.{ts,js,json}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,js,json}\""
+  },
+  "dependencies": {
+    "passport": "^0.7.0",
+    "passport-oauth2": "^1.8.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.15.3",
+    "@types/passport": "^1.0.17",
+    "@types/passport-oauth2": "^1.8.0",
+    "@typescript-eslint/eslint-plugin": "^8.48.0",
+    "@typescript-eslint/parser": "^8.48.0",
+    "chai": "^6.2.1",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.4",
+    "mocha": "^11.7.5",
+    "pnpm": "^10.24.0",
+    "prettier": "^3.7.3",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.48.0"
+  }
+}
