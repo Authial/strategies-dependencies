@@ -379,4 +379,4 @@ MIT © Vaibhav Maurya
 
 ## Repository
 
-https://github.com/authial/authial
+https://github.com/authial/strategies-dependencies

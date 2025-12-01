@@ -1,6 +1,6 @@
 {
   "name": "@authial/strategies-dependencies",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared dependencies for Authial Passport strategies",
   "private": false,
   "type": "module",
@@ -13,12 +13,17 @@
     "oauth2",
     "authentication"
   ],
-  "author": "Vaibhav Maurya",
+   "author": {
+     "name": "Vaibhav Maurya",
+     "email": "thevaibhavmaurya@gmail.com",
+     "url": "https://github.com/thevaibhavmaurya"
+   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/authial/authial.git"
+    "url": "https://github.com/authial/strategies-dependencies.git"
   },
+   "homepage": "https://github.com/authial/strategies-dependencies#readme",
   "files": [
     "dist/**/*",
     "src/typescript/**/*"
